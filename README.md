@@ -13,25 +13,7 @@ Basically, it’s a mini database management system built with just PHP, MySQL, 
 How to Run It
 1. Copy this folder into your htdocs folder (if you’re using XAMPP).  
 2. Start Apache and MySQL from the XAMPP control panel.  
-3. Open phpMyAdmin and create a new database:
-   ```sql
-   CREATE DATABASE crud_demo;
-
-   USE crud_demo;
-
-   CREATE TABLE users (
-       id INT AUTO_INCREMENT PRIMARY KEY,
-       name VARCHAR(100),
-       email VARCHAR(100),
-       phone VARCHAR(15)
-   );
-````
-
-4. Check your `db.php` file — make sure the database name and credentials are correct.
-5. In your browser, go to:
-   `http://localhost/php_crud/`
-
-You’ll see a list of users and buttons to add, edit, or delete them.
+3. Open phpMyAdmin and create a new database eg crud_demo:
 
 Screenshot
 
